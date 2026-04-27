@@ -129,3 +129,10 @@ Prints pipeline summary:
 .Rows cleaned
 
 .Rows inserted
+
+
+# Automation loop (runs every 60 seconds)
+while True:
+    csv_to_database()
+    print("Waiting for next update...\n")
+    time.sleep(60)
