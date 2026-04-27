@@ -74,6 +74,8 @@ Step 1 — Extract (scraper.py)The scraper module:Sends HTTP requests to TradeIn
 
 Output:Raw dataset stored as Pandas DataFrame
 
+
+
 Step 2 — Transform (cleaner.py)The cleaner module improves data quality:
 
 .Removes duplicate records
@@ -90,6 +92,8 @@ Step 2 — Transform (cleaner.py)The cleaner module improves data quality:
 
 Output:Clean structured dataset
 
+
+
 Step 3 — Load (database.py)
 The database module
 
@@ -104,6 +108,8 @@ The database module
 .Allows query access using Pandas
 
 Output:Structured relational database ready for analytics
+
+
 
 Step 4 — Orchestrate (main.py)
 Main module controls full pipeline execution:
